@@ -1,0 +1,32 @@
+{
+  "ethernet": {
+    "src_mac": "00:11:22:33:44:55",
+    "dst_mac": "ff:ff:ff:ff:ff:ff",
+    "ether_type": "0x0800"
+  },
+  "ipv4": {
+    "version": 4,
+    "ihl": 5,
+    "tos": 0,
+    "total_length": 40,
+    "identification": 4660,
+    "flags": 0,
+    "fragment_offset": 0,
+    "ttl": 64,
+    "protocol": "TCP",
+    "checksum": "0xe4e6",
+    "src_ip": "192.168.1.100",
+    "dst_ip": "192.168.1.1"
+  },
+  "layer4": {
+    "src_port": 54321,
+    "dst_port": 80,
+    "seq_num": 305419896,
+    "ack_num": 0,
+    "data_offset": 5,
+    "flags": "0x002",
+    "window_size": 8192,
+    "checksum": "0xcefe",
+    "urgent_pointer": 0
+  }
+}

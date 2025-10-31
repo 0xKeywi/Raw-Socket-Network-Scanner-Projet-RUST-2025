@@ -1,0 +1,12 @@
+[package]
+name = "raw-socket-scanner"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+# pas de dependances externes pour faciliter le build
+# tout est implementé manuellement
+
+[profile.release]
+opt-level = 3
+lto = true
